@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Olusoji Benjamin Idowu</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="sidebar">☰ Menu</button>
+
+<div class="shell">
+
+  <header class="sidebar" id="sidebar">
+    <div class="medallion">OBI</div>
+    <div class="sidebar-name">Olusoji Benjamin Idowu</div>
+    <div class="sidebar-role">Software Engineering Student</div>
+
+    <div class="nav-label">  Menu </div>
+    <ul class="nav-list">
+      <li><a href="index.html" class="nav-link active"><span class="tag">01</span> Home</a></li>
+      <li><a href="about.html" class="nav-link"><span class="tag">02</span> About Me</a></li>
+      <li><a href="projects.html" class="nav-link"><span class="tag">03</span> Projects</a></li>
+      <li><a href="planner.html" class="nav-link"><span class="tag">04</span> Academic Planner</a></li>
+      <li><a href="contact.html" class="nav-link"><span class="tag">05</span> Contact</a></li>
+    </ul>
+
+  </header>
+
+  <main class="main">
+    <p class="eyebrow">Contact</p>
+    <h1>Business Enquiries? Let's get in touch.</h1>
+    <p>Send a message using the form below. All fields are required, and the form checks the email and phone number before it can be sent.</p>
+
+    <hr class="rule">
+
+    <form id="contact-form" class="contact-form" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <div class="field-error" id="err-name"></div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email Address</label>
+        <input type="text" id="email" name="email">
+        <div class="field-error" id="err-email"></div>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone">
+        <div class="field-error" id="err-phone"></div>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <div class="field-error" id="err-message"></div>
+      </div>
+
+      <button type="submit" class="btn">Send Message</button>
+      <div class="form-status success" id="form-status">Message sent — thank you for reaching out. This is a demo form, so nothing is transmitted, but the validation above is fully functional.</div>
+    </form>
+
+    <div class="contact-side panel">
+      <div class="contact-info-row"><span>Email:</span>i.olusoji@gmail.com<span></span></div>
+      <div class="contact-info-row"><span>Phone:</span><span>+234 70355 98895</span></div>
+      <div class="contact-info-row"><span>Location:</span><span>33, Saji Ayangade Street, Anthony, Lagos, Nigeria</span></div>
+      <p style="font-family:var(--font-mono); font-size:0.7rem; color:var(--silver-dim); margin-top:0.75rem; margin-bottom:0;">Dummy contact details — for demonstration purposes only.</p>
+    </div>
+
+    <footer class="site-footer">
+      &copy; 2026 Olusoji Benjamin Idowu. Built for COS 106 — Introduction to Web Technologies.
+    </footer>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
